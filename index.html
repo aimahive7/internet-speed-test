@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahi net | Professional Speed Test</title>
+    <meta name="description"
+        content="Measure your internet connection speed with Mahi Net. Real-time download, upload, and ping tests with a premium interface.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Mahi Net</span>
+            </div>
+            <div class="status-badge" id="statusBadge">Ready</div>
+        </header>
+
+        <div class="speed-gauge-container">
+            <div class="gauge-wrapper">
+                <svg class="gauge-svg" viewBox="0 0 200 200">
+                    <!-- Background Circle -->
+                    <circle class="gauge-bg" cx="100" cy="100" r="90" />
+                    <!-- Progress Circle -->
+                    <circle class="gauge-progress" id="gaugeProgress" cx="100" cy="100" r="90" />
+                </svg>
+                <div class="gauge-content">
+                    <span class="speed-value" id="mainSpeed">0.0</span>
+                    <span class="speed-unit">Mbps</span>
+                    <span class="current-phase" id="currentPhase">IDLE</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="start-btn">
+                <span class="btn-text">GO</span>
+                <span class="btn-glow"></span>
+            </button>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                    </svg>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Ping</span>
+                    <span class="stat-value" id="pingValue">--</span>
+                    <span class="stat-unit">ms</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" y1="15" x2="12" y2="3" />
+                    </svg>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Download</span>
+                    <span class="stat-value" id="downloadValue">--</span>
+                    <span class="stat-unit">Mbps</span>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="17 8 12 3 7 8" />
+                        <line x1="12" y1="3" x2="12" y2="15" />
+                    </svg>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-label">Upload</span>
+                    <span class="stat-value" id="uploadValue">--</span>
+                    <span class="stat-unit">Mbps</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
